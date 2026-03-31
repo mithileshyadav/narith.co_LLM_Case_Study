@@ -1,0 +1,14 @@
+project/
+│
+├── input/
+│   ├── doc_001.pdf
+│   ├── doc_002.pdf
+│   ├── doc_003.pdf
+│
+├── output/
+│
+├── main.py
+├── extractor.py
+├── utils.py
+├── requirements.txt
+└── README.md
